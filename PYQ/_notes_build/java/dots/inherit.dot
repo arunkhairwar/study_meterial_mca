@@ -1,5 +1,0 @@
-digraph G { rankdir=TB; nodesep=0.3; fontname="Helvetica"; node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#eef4ff", color="#3b6fd6"]; edge [fontname="Helvetica", fontsize=9, color="#555555"]; edge [dir=back, arrowtail=empty];
- subgraph cluster1 { label="Single"; fontname="Helvetica"; fontsize=11; style=dashed; A1 [label="A"]; B1 [label="B"]; A1 -> B1; }
- subgraph cluster2 { label="Multilevel"; fontname="Helvetica"; fontsize=11; style=dashed; A2 [label="A"]; B2 [label="B"]; C2 [label="C"]; A2 -> B2 -> C2; }
- subgraph cluster3 { label="Hierarchical"; fontname="Helvetica"; fontsize=11; style=dashed; A3 [label="A"]; B3 [label="B"]; C3 [label="C"]; A3 -> B3; A3 -> C3; }
- subgraph cluster4 { label="Multiple (only via interfaces)"; fontname="Helvetica"; fontsize=11; style=dashed; color="#c62828"; I1 [label="Interface X", fillcolor="#fde2e1", color="#c62828"]; I2 [label="Interface Y", fillcolor="#fde2e1", color="#c62828"]; C4 [label="C"]; I1 -> C4; I2 -> C4; } }

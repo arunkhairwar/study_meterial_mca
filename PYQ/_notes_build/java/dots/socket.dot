@@ -1,4 +1,0 @@
-digraph G { rankdir=LR; fontname="Helvetica"; node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#eef4ff", color="#3b6fd6"]; edge [fontname="Helvetica", fontsize=9, color="#555555"];
- subgraph cluster_s { label="Server"; fontname="Helvetica"; style=dashed; s1 [label="ServerSocket ss =\nnew ServerSocket(5000)"]; s2 [label="Socket s = ss.accept()\n(waits)"]; s3 [label="read / write\nstreams"]; s4 [label="close()"]; s1 -> s2 -> s3 -> s4; }
- subgraph cluster_c { label="Client"; fontname="Helvetica"; style=dashed; c1 [label="Socket s = new\nSocket(host, 5000)"]; c2 [label="write / read\nstreams"]; c3 [label="close()"]; c1 -> c2 -> c3; }
- c1 -> s2 [label="connect", color="#3b6fd6", penwidth=2, constraint=false]; c2 -> s3 [dir=both, label="data", color="#3b6fd6", penwidth=2, constraint=false]; }

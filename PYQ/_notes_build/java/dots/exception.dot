@@ -1,4 +1,0 @@
-digraph G { rankdir=TB; fontname="Helvetica"; node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#eef4ff", color="#3b6fd6"]; edge [fontname="Helvetica", fontsize=9, color="#555555"];
- T [label="Throwable"]; E [label="Exception\n(recoverable)"]; R [label="Error\n(not recoverable)\nOutOfMemoryError,\nStackOverflowError", fillcolor="#fde2e1", color="#c62828"];
- C [label="Checked\n(compile time)\nIOException,\nSQLException", fillcolor="#fff3cd", color="#b8860b"]; U [label="Unchecked = RuntimeException\nArithmeticException,\nNullPointerException,\nArrayIndexOutOfBounds", fillcolor="#e8f5e9", color="#2e7d32"];
- T -> E; T -> R; E -> C; E -> U; }

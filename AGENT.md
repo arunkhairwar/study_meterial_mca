@@ -12,6 +12,9 @@ Work here = producing practical files and assignment answers as Word documents.
 3. **Never modify the original PDFs.** Create new files alongside them.
 4. Once a PDF's content has been pasted/converted, save it as a `.md` next to the
    PDF (same base name) so it never needs to be read again.
+5. **No notes build folders.** Don't create or keep `_notes_build/` (or any
+   build scripts/templates/source folders) for notes. Deliver only the final
+   files; work in the scratchpad and discard sources.
 
 ## Output formats
 
@@ -163,3 +166,4 @@ the SQL*Plus transcript from the answers PDF, kept as-is.
 - [x] ADBMS — assignment (`adbms/answers/adbms_assignment_answer.*`, 18 questions, intro → bullets → conclusion) — awaiting review
 - [ ] Software Engineering — assignment (theory only)
 - [x] PYQ — `PYQ/` has 21 real RTMNU Sem-I papers (W22–W25, scanned images, no text layer) + 4 exam timetables; index in `PYQ/README.md`
+- [x] PYQ notes — Java (`PYQ/1T1_.../Java_PYQ_Notes.pdf`) and DCN (`PYQ/1T2_.../DCN_PYQ_Notes.pdf`): priority table → How to Write Answers (3 model answers) → unit-wise notes — awaiting review (build sources deleted on request)

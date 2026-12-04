@@ -1,4 +1,0 @@
-digraph G { rankdir=LR; ranksep=0.4; fontname="Helvetica"; node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#eef4ff", color="#3b6fd6"]; edge [fontname="Helvetica", fontsize=9, color="#555555"];
- a [label="Browser requests\nhello.jsp", shape=oval, fillcolor="#e8f5e9", color="#2e7d32"]; b [label="1. Translation\nJSP → Servlet (.java)"]; c [label="2. Compilation\n.java → .class"];
- d [label="3. Load +\njspInit() (once)"]; e [label="4. _jspService()\n(every request)", fillcolor="#fff3cd", color="#b8860b"]; f [label="HTML response\nto browser", shape=oval];
- a -> b -> c; c -> d [constraint=false]; d -> e -> f; {rank=same; a; d} {rank=same; b; e} {rank=same; c; f} }
