@@ -22,4 +22,7 @@ S-2025 = 1778–1781 · W-2025 = 1683–1686.
 ## Notes (from PYQ)
 - `1T1_Advanced_Java_Programming/Java_PYQ_Notes.pdf` — topic priority table + exam-ready notes (diagrams, tested programs).
 - `1T2_Data_Communication_and_Network/DCN_PYQ_Notes.pdf` — same format (theory subject: worked RSA / Diffie-Hellman / CRC examples instead of programs).
+- `1T3_Open_Source_Web_Programming_PHP/PHP_PYQ_Notes.pdf` — same format (programs hand-traced; PHP not installed).
+- `1T4_Advanced_DBMS_and_Administration/ADBMS_PYQ_Notes.pdf` — same format (worked normalization examples, Oracle SQL syntax; not run).
+- `1T5_Software_Engineering/SE_PYQ_Notes.pdf` — same format (only 3 papers exist; syllabus-only topics marked).
 - `*/..._PYQ_questions.md` — typed text of every paper (no need to re-read the scans).

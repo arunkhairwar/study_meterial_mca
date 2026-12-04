@@ -167,3 +167,4 @@ the SQL*Plus transcript from the answers PDF, kept as-is.
 - [ ] Software Engineering — assignment (theory only)
 - [x] PYQ — `PYQ/` has 21 real RTMNU Sem-I papers (W22–W25, scanned images, no text layer) + 4 exam timetables; index in `PYQ/README.md`
 - [x] PYQ notes — Java (`PYQ/1T1_.../Java_PYQ_Notes.pdf`) and DCN (`PYQ/1T2_.../DCN_PYQ_Notes.pdf`): priority table → How to Write Answers (3 model answers) → unit-wise notes — awaiting review (build sources deleted on request)
+- [x] PYQ notes — PHP, ADBMS, SE (`PYQ/1T3|1T4|1T5_.../*_PYQ_Notes.pdf`, 31/31/25 pages) + typed `*_PYQ_questions.md` (OCR) for each — awaiting review
