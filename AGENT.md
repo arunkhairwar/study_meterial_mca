@@ -162,3 +162,4 @@ the SQL*Plus transcript from the answers PDF, kept as-is.
 - [x] PHP — assignment (`php/answers/php_assignment_answer.*`, 20 questions; Q6–Q9 pattern logic verified) — awaiting review
 - [x] ADBMS — assignment (`adbms/answers/adbms_assignment_answer.*`, 18 questions, intro → bullets → conclusion) — awaiting review
 - [ ] Software Engineering — assignment (theory only)
+- [x] PYQ — `PYQ/` has 21 real RTMNU Sem-I papers (W22–W25, scanned images, no text layer) + 4 exam timetables; index in `PYQ/README.md`

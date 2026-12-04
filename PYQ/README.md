@@ -1,0 +1,20 @@
+# RTMNU MCA (2-Year, CBCS) — Semester I Previous Year Question Papers
+
+Real RTMNU university papers (scanned), max marks 80, 3 hours, 5 questions (Either/Or).
+Source: rtmnuonline.com (scans of official RTMNU papers, verified by paper code in header —
+`KW` = Winter, `KS` = Summer). Timetables: official RTMNU programme PDFs.
+
+| Subject | W-2022 | S-2024 | W-2024 | S-2025 | W-2025 |
+|---|---|---|---|---|---|
+| 1T1 Advanced Java Programming | ✔ | — | ✔ | ✔ | ✔ |
+| 1T2 Data Communication & Network | ✔ | — | ✔ | ✔ | ✔ |
+| 1T3 Open Source Web Programming using PHP | ✔ | ✔ | ✔ | ✔ | ✔ |
+| 1T4 Advanced DBMS & Administration | ✔ | ✔ | ✔ | ✔ | ✔ |
+| 1T5 Software Engineering | ✔ | ✔ | ✔ | — | — |
+
+**Total: 21 papers.** "—" = not available online (also missing for all subjects:
+Summer 2023, Winter 2023). This 2-year MCA syllabus started 2022-23, so Winter 2022
+is the first exam — nothing older exists for these subjects.
+
+Paper codes: W-2022 = 7868–7872 · S-2024 = 2008–2010 · W-2024 = 1778–1782 ·
+S-2025 = 1778–1781 · W-2025 = 1683–1686.
