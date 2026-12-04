@@ -5,7 +5,7 @@ Q1 = Unit 1 (software, myths, layered technology, CMMI, PSP/TSP, process models,
 requirements, SRS) · Q2 = Unit 2 (RE process, system models, design concepts,
 architectural design) · Q3 = Unit 3 (OO design, UI design, testing, product metrics) ·
 Q4 = Unit 4 (process/project metrics, risk management, quality management) · Q5 = 4 × 4 marks.
-OCR'd from scans. Only 3 papers exist online (no S-2025, W-2025).
+OCR'd from scans; W-2025 typed from the student's photo (`softwareEngineering_winter-2025.jpeg`). S-2025 not available.
 
 ## Winter 2022 (SPM/KW/22/7872)
 1. EITHER (A) Define software engineering. What are software myths? Explain. (B) Define process model. Explain incremental process model in detail.
@@ -39,3 +39,14 @@ OCR'd from scans. Only 3 papers exist online (no S-2025, W-2025).
 4. Either a) What is software measurement? Explain metrics for software quality. b) Differentiate risk projection and risk refinement.
    OR c) What is quality management? Explain the concept of quality. d) Explain the ISO 9000 quality standards with suitable example.
 5. a) Discuss the software requirements document. b) Explain architectural design. c) What are the metrics for testing? Explain. d) Note on RMMM plan.
+
+## Winter 2025 (MPZ/KW/25/1687) — from photo
+1. Either a) What is software engineering? Explain the generic view of software engineering as a layered technology. b) Explain the Capability Maturity Model Integration (CMMI).
+   OR c) Explain the waterfall model in detail. d) What is process framework? Explain layered technology in detail.
+2. Either a) Short note on: i) Data models ii) Object models. b) What is feasibility study? Explain types of feasibility.
+   OR c) Explain the design process & design quality. d) Explain UML diagrams with suitable example.
+3. Either a) Explain the test strategies for conventional software. b) Explain object-oriented design with example.
+   OR c) Explain the metrics for testing and metrics for maintenance. d) Explain the Golden Rules in user interface design.
+4. Either a) Explain risk refinement, RMMM & RMMM plan. b) Explain the concept of software quality and software quality management.
+   OR c) What are the measures used for reliability and availability? Explain. d) Explain the ISO 9000 quality standards.
+5. a) Explain the software requirement document. b) Explain an architectural design process. c) Explain validation testing and system testing. d) Explain software reliability.
