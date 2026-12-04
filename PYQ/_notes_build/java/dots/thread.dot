@@ -1,0 +1,4 @@
+digraph G { rankdir=LR; fontname="Helvetica"; node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#eef4ff", color="#3b6fd6"]; edge [fontname="Helvetica", fontsize=9, color="#555555"];
+ New [fillcolor="#e8f5e9", color="#2e7d32"]; Runnable; Running [fillcolor="#fff3cd", color="#b8860b"]; Blocked [label="Blocked /\nWaiting"]; Dead [label="Terminated\n(Dead)", fillcolor="#fde2e1", color="#c62828"];
+ New -> Runnable [label="start()"]; Runnable -> Running [label="scheduler\npicks"]; Running -> Runnable [label="yield() /\ntime over"];
+ Running -> Blocked [label="sleep() wait()\njoin() I/O"]; Blocked -> Runnable [label="notify() / time up\nI/O done"]; Running -> Dead [label="run() ends\n/ stop()"]; }

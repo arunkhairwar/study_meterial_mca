@@ -1,0 +1,4 @@
+digraph G { rankdir=TB; fontname="Helvetica"; node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#eef4ff", color="#3b6fd6"]; edge [fontname="Helvetica", fontsize=9, color="#555555"]; edge [dir=back, arrowtail=empty];
+ O [label="Object"]; C [label="Component"]; Ct [label="Container"]; W [label="Window"]; P [label="Panel"]; F [label="Frame", fillcolor="#fff3cd", color="#b8860b"]; D [label="Dialog"]; A [label="Applet", fillcolor="#fff3cd", color="#b8860b"];
+ ctl [label="Controls: Button, Label, TextField, TextArea,\nCheckbox, CheckboxGroup (radio), Choice, List, Scrollbar", fillcolor="#e8f5e9", color="#2e7d32"];
+ O -> C; C -> Ct; C -> ctl; Ct -> W; Ct -> P; W -> F; W -> D; P -> A; }

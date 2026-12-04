@@ -1,0 +1,4 @@
+digraph G { rankdir=TB; fontname="Helvetica"; node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#eef4ff", color="#3b6fd6"]; edge [fontname="Helvetica", fontsize=9, color="#555555"];
+ t [label="try { risky code }"]; q [label="Exception\noccurred?", shape=diamond, style=filled, fillcolor="#fff3cd", color="#b8860b"];
+ c [label="catch (Type e)\n{ handle it }"]; f [label="finally { always runs:\nclose files / connections }", fillcolor="#e8f5e9", color="#2e7d32"]; n [label="rest of program"];
+ t -> q; q -> c [label="yes"]; q -> f [label="no"]; c -> f; f -> n; }

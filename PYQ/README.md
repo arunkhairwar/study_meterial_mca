@@ -18,3 +18,8 @@ is the first exam — nothing older exists for these subjects.
 
 Paper codes: W-2022 = 7868–7872 · S-2024 = 2008–2010 · W-2024 = 1778–1782 ·
 S-2025 = 1778–1781 · W-2025 = 1683–1686.
+
+## Notes (from PYQ)
+- `1T1_Advanced_Java_Programming/Java_PYQ_Notes.pdf` — topic priority table + exam-ready notes (diagrams, tested programs).
+- `*/..._PYQ_questions.md` — typed text of every paper (no need to re-read the scans).
+- `_notes_build/<subject>/` — sources: `node build.js <tpl>.html <out>.html`, then print with headless Chrome.
